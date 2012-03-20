@@ -8,4 +8,5 @@ Considérant que la liberté, l'égalité et la dignité de l'homme ne peuvent �
 - les libertés politiques et les libertés syndicales ;
 - les droits économiques et sociaux ;
 - les droits attachés à la famille, cellule de base de la société islamique.
+Uni à travers l’histoire, par des valeurs morales et spirituelles partagées et aspirant à un avenir commun, le peuple mauritanien reconnait et proclame sa diversité culturelle, socle de l’unité nationale et de la cohésion sociale, et son corollaire, le droit à la différence. La langue arabe, langue officielle du pays et les autres langues nationales, le poular, le soninké et le wolof, constituent, chacune en elle-même, un patrimoine national commun à tous les Mauritaniens que l’Etat se doit, au nom de tous, de préserver et promouvoir.
 Conscient de la nécessité de resserrer les liens avec les peuples frères, le peuple mauritanien, peuple musulman, arabe et africain, proclame qu'il oeuvrera à la réalisation de l'unité du Grand Maghreb, de la nation arabe et de l'Afrique et à la consolidation de la paix dans le monde.
