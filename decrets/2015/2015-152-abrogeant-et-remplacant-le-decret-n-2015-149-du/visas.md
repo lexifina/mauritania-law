@@ -1,0 +1,1 @@
+Décret n°2015 – 152 du 16 Septembre 2015 abrogeant et remplaçant le Décret n°2015 – 149 du 07 Septembre 2015, portant augmentation forfaitaire de salaires sous forme de frais d’hôtel au profit des Ambassadeurs, et Consuls généraux.
