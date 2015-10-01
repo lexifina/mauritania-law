@@ -1,0 +1,1 @@
+Décret n°2015-158 du 01 Octobre 2015 abrogeant et remplaçant le décret 2006- 002 du 17 janvier 2006 relatif à la commission d’évaluation des diplômes, définissant sa composition, les modalités de son organisation et son fonctionnement.
