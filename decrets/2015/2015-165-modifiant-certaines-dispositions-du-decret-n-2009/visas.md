@@ -1,0 +1,1 @@
+Décret n°2015-165 modifiant certaines dispositions du décret n°2009-162 du 29 Avril 2009, modifié, fixant les modalités d’attribution des bourses de l’Enseignement Supérieur et des stages de perfectionnement en Mauritanie et à l’étranger.
