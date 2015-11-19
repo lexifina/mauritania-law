@@ -1,0 +1,1 @@
+Décret n°2015-167 du 19 Novembre 2015 modifiant certaines dispositions du décret n°2014-180 du 1er décembre 2014 portant organisation et fonctionnement de l’Institut Supérieur Professionnel des Langues, de Traduction et d’Interprétariat (ISPLTI).
