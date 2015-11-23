@@ -1,0 +1,1 @@
+Décret n°2015-170 du 23 Novembre 2015 modifiant et complétant certaines Dispositions du Décret n°90-118 du 19 Aout 1990 modifié par le décret n°2009- 247 du 21 Décembre 2009 fixant la composition, l’organisation et le fonctionnement des Organes Délibérants des Etablissement Publics.
