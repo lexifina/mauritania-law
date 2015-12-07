@@ -1,0 +1,1 @@
+Décret n°2015-177 du 07 Décembre 2015 portant modification des dispositions de l’article 4 du décret 2011-230 portant modalités d’application des articles 7, 8, 12, 18 et 29 du Code des Hydrocarbures Bruts, relatif aux droits pétroliers.
