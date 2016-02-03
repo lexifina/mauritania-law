@@ -1,0 +1,1 @@
+Décret n°2016-19 du 03 Février 2016 Portant approbation et déclarant d’utilité publique le plan de lotissement de la zone dite « Ancien aéroport de Nouakchott » Moughataa de Dar Naim, commune de Dar Naim ; Wilaya de Nouakchott Nord.
