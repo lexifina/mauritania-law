@@ -1,0 +1,1 @@
+Décret n°2016 - 23 du 10 Février 2016 Modifiant certaines dispositions du décret n°085-2015 du 13 mai 2015 portant création d’une Société Nationale dénommée Société Mauritanienne des Produits Laitiers (SMPL).
