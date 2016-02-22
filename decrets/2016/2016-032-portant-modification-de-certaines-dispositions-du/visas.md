@@ -1,0 +1,1 @@
+Décret n°2016-32 du 22 Février 2016 portant modification de certaines dispositions du Décret n°2005-002 du 18 Janvier 2005 portant création de l’Agence Nationale de Promotion de l’Emploi des Jeunes (ANAPEJ) et fixant ses règles d’organisation et de fonctionnement.
