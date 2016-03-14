@@ -1,0 +1,1 @@
+Décret n°2016-039 du 14 Mars 2016 portant modification de certaines dispositions du décret n°034/2006 du 10/05/2006, portant réorganisation et fonctionnement de l’inspection générale de l’administration judiciaire et pénitentiaire
