@@ -1,0 +1,1 @@
+Décret n° 2016-069 du 11 Avril 2016 fixant le montant des rémunérations dues aux notaires et huissiers ayant dressé les protêts et aux greffiers du tribunal compétent pour les différentes formalités dont ils sont chargés
