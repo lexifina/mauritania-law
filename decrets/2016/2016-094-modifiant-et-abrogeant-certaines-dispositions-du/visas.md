@@ -1,0 +1,1 @@
+Décret n°2016-094 du 10 Mai 2016 modifiant et abrogeant certaines dispositions du décret n°2011-059 du 14 février 2011 portant création du Fonds Régional de Développement (FRD) et fixant ses modalités de mise en œuvre.
