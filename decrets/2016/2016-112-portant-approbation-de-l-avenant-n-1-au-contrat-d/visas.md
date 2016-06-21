@@ -1,0 +1,1 @@
+Décret n° 2016-112 du 21 Juin 2016 Portant Approbation de l’Avenant N°1 au Contrat d’Exploration-Production portant sur le bloc C-3 du Bassin Côtier, signé le 23 mai 2016 entre l’Etat Mauritanien et le Consortium dont l’Opérateur est la société TULLOW OIL MAURITANIA LIMITED.
