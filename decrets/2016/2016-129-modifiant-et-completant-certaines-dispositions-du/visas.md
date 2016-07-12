@@ -1,0 +1,1 @@
+Décret n°2016-129 du 12 Juillet 2016 Modifiant et Complétant certaines dispositions du décret 2007-015 du 15/01/2007 portant statut particulier applicable aux corps de l’Enseignement Fondamental et Secondaire.
