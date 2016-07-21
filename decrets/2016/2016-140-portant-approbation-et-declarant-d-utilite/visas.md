@@ -1,0 +1,1 @@
+Décret n° 2016-140 du 21 juillet 2016, portant approbation et déclarant d’utilité publique les plans de lotissement des blocs la zone de l’ancien aéroport de Nouakchott Moughataa de Dar Naim, Wilaya de Nouakchott Nord
