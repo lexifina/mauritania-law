@@ -1,0 +1,1 @@
+Décret 2016-157 du 23 Août 2016 modifiant, complétant et abrogeant certaines dispositions du décret n°2006- 126/PM du 04 décembre 2006 portant statut des enseignent chercheurs universitaires et hospitalo-universitaire.
