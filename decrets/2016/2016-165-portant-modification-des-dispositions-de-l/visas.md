@@ -1,0 +1,1 @@
+Décret n° 2016-165 du 07 Septembre 2016 portant modification des dispositions de l’article 2 du décret n°2013-119 du 07 Juillet 2013 portant création d’un établissement public à caractère administratif, dénommé Ecole Nationale des Travaux Publics(ENTP) et fixant ses règles d’organisation et de fonctionnement
