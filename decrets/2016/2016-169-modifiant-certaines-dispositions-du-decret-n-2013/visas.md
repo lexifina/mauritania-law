@@ -1,0 +1,1 @@
+Décret n°2016-0169 du 27 Septembre 2016 modifiant certaines dispositions du décret n°2013-048 du 28 mars 2013 portant création d’un établissement public dénommé « Agence Nationale TADAMOUN de la lutte contre les séquelles de l’Esclavage, de l’Insertion et de la lutte contre la Pauvreté » et fixant les règles de son organisation et de son fonctionnement
