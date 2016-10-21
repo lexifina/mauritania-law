@@ -1,0 +1,1 @@
+Décret n°2016-181 du 21 Octobre 2016 complétant certaines dispositions du décret 2016-160/PM du 23 Août 2016 portant réorganisation de l’Ecole Supérieure Polytechnique et fixant les règles de son fonctionnement
