@@ -1,0 +1,1 @@
+Décret n°2016-192 du 09 Novembre 2016 portant approbation d’une convention d’Etablissement entre le Gouvernement de la République Islamique de Mauritanie et la Société LES FERMES NATIONALES AVICOLES (FAVICOLES)
