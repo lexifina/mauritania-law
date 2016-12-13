@@ -1,0 +1,1 @@
+Décret n°2016-205 du 13 Décembre 2016 portant création, d’un établissement public à caractère administratif dénommé : l’Institut Mauritanien de Recherche et de Formation en Matière du Patrimoine et de la culture et fixant les règles de son organisation et fonctionnement.
