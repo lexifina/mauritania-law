@@ -1,0 +1,1 @@
+Décret n°2016-222 du 30 Décembre 2016 portant approbation et déclarant d’utilité publique un plan de lotissement situé au Nord de l’extension du Campus Universitaire dans la Moughataa de Tevragh Zeina, commune de Tevragh Zeina, Wilaya de Nouakchott Ouest, dénommé « Lotissement Nord Campus Universitaire » (LNCU)
