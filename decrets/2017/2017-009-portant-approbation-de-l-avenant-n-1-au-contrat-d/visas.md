@@ -1,0 +1,1 @@
+Décret n° 2017-009 du 30 Janvier 2017 Portant Approbation de l’Avenant N°1 au Contrat d’Exploration-Production portant sur le bloc C-9 du Bassin Côtier, signé le 18 décembre 2011 entre l’Etat Mauritanien et la société Total E&P Mauritania Block C9 B.V.
