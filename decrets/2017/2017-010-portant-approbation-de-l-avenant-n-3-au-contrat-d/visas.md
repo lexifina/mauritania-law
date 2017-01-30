@@ -1,0 +1,1 @@
+Décret n° 2017-010 du 30 Janvier 2017 Portant Approbation de l’Avenant N°3 au Contrat d’Exploration-Production portant sur le bloc Ta29 du Bassin de Taoudeni, signé le 25 décembre 2011 entre l’Etat Mauritanien et la société Total E&P Mauritania Block Ta29 B.V.
