@@ -1,0 +1,1 @@
+Décret n°0113-2017 du 23 Février 2017 modifiant certaines dispositions du décret n°64-134 du 3 Août 1964 fixant l’avancement des officiers de l’Armée Nationale, les conditions d’admission des officiers de réserve dans l’Armée active, les limites d’âge des officiers
