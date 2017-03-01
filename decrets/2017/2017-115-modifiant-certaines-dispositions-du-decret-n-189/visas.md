@@ -1,0 +1,1 @@
+Décret n°0115-2017 du 01 Mars 2017 modifiant certaines dispositions du décret n°189-2014 du 07 Septembre 2014 fixant les attributions du Ministre des Affaires Etrangères et de la Coopération et l’Organisation de l’Administration Centrale de son Département
