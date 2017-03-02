@@ -1,0 +1,1 @@
+Décret n°2017-022 du 02 Mars 2017 abrogeant et remplaçant le décret n°2016-163 du 7 Septembre 2016 portant création d’une Autorité de Coordination chargée de la Sécurité et de la Sûreté de l’Aéroport International de Nouakchott Oumtounsy
