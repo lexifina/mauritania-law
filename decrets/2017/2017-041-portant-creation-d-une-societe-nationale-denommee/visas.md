@@ -1,0 +1,1 @@
+Décret n°2017-041 du 04 Avril 2017 Ministre de l’Economie et des Finances sont portant création d’une Société Nationale chargés, chacun en ce qui le concerne, de dénommée le Centre Hospitalier des l’exécution du présent décret qui sera publié Spécialités de Nouadhibou au Journal Officiel de la République
