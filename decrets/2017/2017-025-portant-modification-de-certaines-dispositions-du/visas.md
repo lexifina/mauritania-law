@@ -1,0 +1,1 @@
+Décret n°2017-025 du 06 Mars 2017 portant modification de certaines dispositions du décret 2013-019 du 18/02/2013 portant attributions, organisation et modalités de fonctionnement de l’Autorité de la Zone Franche de Nouadhibou
