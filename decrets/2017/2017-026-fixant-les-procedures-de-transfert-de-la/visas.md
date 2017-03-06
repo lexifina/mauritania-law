@@ -1,0 +1,1 @@
+Décret n°026-2017 du 06 Mars 2017 fixant les procédures de transfert de la propriété des terrains relevant de l’Autorité de la Zone Franche de Nouadhibou, les donner en bail commercial ou emphytéotique
