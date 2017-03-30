@@ -1,0 +1,1 @@
+Décret n°0133-2017 du 30 Mars 2017 portant ratification de l’accord de prêt signé le 04 Novembre 2016 entre le Gouvernement de la République Islamique de Mauritanie et le Fonds Africain de Développement (FAD), destiné au financement du Projet d’Appui à la Promotion de Micro – Petites et Moyennes Entreprises et à l’Emploi des Jeunes (PAMPEJ)
