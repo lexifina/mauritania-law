@@ -1,0 +1,1 @@
+Décret n°2017-057 du 15 Mai 2017 Modifiant les dispositions de l’article 31 du décret 2016-160 du 23 août 2016 Portant réorganisation de l’Ecole Supérieure Polytechnique et fixant les règles de son fonctionnement.
