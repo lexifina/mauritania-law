@@ -1,0 +1,1 @@
+Décret n°2017-093 du 10 Juillet 2017 portant création de l’Autorité Mauritanienne d’assurance – qualité de l’Enseignement Supérieur et fixant les règles de son organisation et fonctionnement TIITRE I : Dispositions Générales
