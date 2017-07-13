@@ -1,0 +1,1 @@
+Décret n°2017-095 du 13 Juillet 2017 portant approbation de l’Avenant n°1 au Contrat d’Exploration-Production portant sur le bloc C-18 du Bassin côtier, signé le 17 mai 2012 entre l’Etat Mauritanien et la société Tullow Mauritania Limited
