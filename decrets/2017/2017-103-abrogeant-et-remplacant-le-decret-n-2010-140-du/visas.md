@@ -1,0 +1,1 @@
+Décret n°2017-0103 du 24 Juillet 2017 abrogeant et remplaçant le décret n°2010-140 du 14 Juin 2010, réglementant la collecte, le stockage, le transport, l’achat, la vente et l’exportation de la ferraille en Mauritanie
