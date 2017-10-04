@@ -1,0 +1,1 @@
+Décret n°394-2017 du 04 Octobre 2017 relatif aux insignes distinctifs de grade et de l’uniforme des Officiers Généraux de la Garde Nationale MLE G 121 245 MLE G 120 251 MLE G 123 246 MLE G 122 252 MLE G 117 239
