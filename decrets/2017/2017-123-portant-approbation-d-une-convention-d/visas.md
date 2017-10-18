@@ -1,0 +1,1 @@
+Décret n°2017-123 du 18 Octobre 2017 portant approbation d’une convention d’établissement entre le Gouvernement de la République Islamique de Mauritanie et la Société Mauritanienne de Produits Alimentaires (MPA)
