@@ -1,0 +1,1 @@
+Décret n° 2017 - 154/ PM du 28 décembre 2017 Portant Approbation du Contrat d’Exploration-Production portant sur le bloc C-14 du Bassin Côtier, signé le 04 décembre 2017entre l’Etat Mauritanien et la société EXXONMOBIL MAURITANIA (C14) B.V.
