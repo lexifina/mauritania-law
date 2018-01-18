@@ -1,0 +1,1 @@
+Loi n° 2018- 004 autorisant la ratification de l’accord de prêt, signé le 27 Août 2017 à Nouakchott entre la République Islamique de Mauritanie et le Fonds Saoudien de Développement (FDS), destiné au financement du projet d’extension et de réhabilitation du Canal de Koundi L’Assemblée Nationale a adopté, Le Président de la République promulgue la loi dont la teneur suit :
