@@ -1,0 +1,1 @@
+Loi n°2018-016 portant ratification de l’Ordonnance n°2017-001 du 27 décembre 2017, portant modification de la loi n°73-135 du 18 Juin 1973, instituant l’Unité Monétaire Nationale L’Assemblée Nationale a adopté, Le Président de la République promulgue la loi dont la teneur suit :
