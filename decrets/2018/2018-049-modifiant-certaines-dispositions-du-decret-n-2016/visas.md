@@ -1,0 +1,1 @@
+Décret n°2018-049 du 16 Mars 2018 modifiant certaines dispositions du décret n° 2016- 138 du 21 Juillet 2016 portant création de l’Université de Nouakchott Al Aasriya et fixant les règles de son organisation et fonctionnement.
