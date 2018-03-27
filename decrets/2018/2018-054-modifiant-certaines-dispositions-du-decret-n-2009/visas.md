@@ -1,0 +1,1 @@
+Décret n° 2018-054 du 27 Mars 2018 modifiant certaines dispositions du décret n° 2009-158 du 29 Avril 2009, modifié, portant création, organisation et fonctionnement de l’Institut Supérieur d’Enseignement Technologique de Rosso.
