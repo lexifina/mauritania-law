@@ -1,0 +1,1 @@
+Décret n°2018-060 du 12 Avril 2018 modifiant et complétant certaines dispositions du décret n°2015-054 du 05 mars 2015 fixant les règles d’organisation et de fonctionnement du Parc National du Banc d’Arguin
