@@ -1,0 +1,1 @@
+Décret n°2018-071 du 30 Avril 2018 Portant modification de certaines dispositions du décret 2007/151 du 22 Août 2007 fixant l’organisation et les règles de fonctionnement des Ecoles Normales des Instituteurs.
