@@ -1,0 +1,1 @@
+Décret n°2018-092 du 21 Mai 2018 modifiant certaines dispositions du décret 2016-044 du 21 mars 2016 fixant le cadre général du régime des études et des conditions d’obtention des diplômes nationaux dans le système Licence- Master – Doctorat (LMD).
