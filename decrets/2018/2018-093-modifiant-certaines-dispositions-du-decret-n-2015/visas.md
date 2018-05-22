@@ -1,0 +1,1 @@
+Décret n°2018- 093 du 22 Mai 2018 modifiant certaines dispositions du décret n°2015-047 du 26 février 2015 fixant le Statut Particulier des Corps des Gestionnaires des ressources humaines des administrations de l’Etat et de ses Etablissements Publics à caractère administratif.
