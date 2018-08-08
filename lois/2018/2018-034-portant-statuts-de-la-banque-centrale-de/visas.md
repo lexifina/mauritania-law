@@ -1,0 +1,21 @@
+LOI N° 2018 -034 /PR/ PORTANT
+
+STATUTS DE LA BANQUE CENTRALE
+
+DE MAURITANIE
+
+L’Assemblée Nationale a adopté ;
+
+Le Président de la République promulgue la loi dont la teneur suit :
+
+TITRE PREMIER - TITRE
+
+PREMIER - STRUCTURE ET
+
+ORGANISATION DE LA BANQUE
+
+CENTTRALE
+
+CHAPITRE PREMIER - DISPOSITIO
+
+NS GÉNÉRALES
