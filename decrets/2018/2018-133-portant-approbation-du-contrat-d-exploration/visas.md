@@ -1,0 +1,1 @@
+Décret n° 2018-133 du 29 Août 2018 Portant Approbation du Contrat d’Exploration-Production portant sur le bloc C-10 du Bassin Côtier, signé le 23 juillet 2018 entre l’Etat Mauritanien et la société Shell Exploration and Production Mauritania (C10) B.V.
