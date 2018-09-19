@@ -1,0 +1,1 @@
+Décret n° 271-2018 du 19 Septembre 2018 fixant les attributions du Ministre de la Culture, de l’Artisanat et des Relations avec le Parlement et l’organisation de l’administration centrale de son département
