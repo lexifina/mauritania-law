@@ -1,0 +1,1 @@
+Décret n°2018-142 du 09 Octobre 2018 fixant les modalités de transfert des ressources et patrimoine de la Matricule 87083 Matricule 97521 Matricule 109572 107660 105620 104609 supérieures à titre définitif de personnel officier de la Gendarmerie Nationale
