@@ -1,0 +1,1 @@
+Décret n° 313-2018 du 06 Décembre 2018 fixant les attributions du Ministre de la Fonction Publique, du Travail, de l’Emploi et de la Modernisation de l’Administration et l’organisation de l’administration centrale de son département.
