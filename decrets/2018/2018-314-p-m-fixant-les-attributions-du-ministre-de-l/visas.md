@@ -1,0 +1,1 @@
+Décret n°314 - 2018 du 06 Décembre 2018 /P.M. fixant les attributions du Ministre de l’Enseignement Supérieur, de la Recherche Scientifique et des Technologies de l’Information et de la Communication et l’organisation de l’administration centrale de son département.
