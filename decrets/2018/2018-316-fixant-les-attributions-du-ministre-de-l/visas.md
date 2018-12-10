@@ -1,0 +1,1 @@
+Décret N° 316 – 2018 du 10 Décembre 2018 Fixant les attributions du Ministre de l’Education Nationale et de la Formation Professionnelle et l’organisation de l’administration centrale de son département.
