@@ -1,0 +1,1 @@
+Décret n° 2019-037 du 01 Mars 2019 modifiant et complétant certaines dispositions du décret 2002-053 du 16 juin 2002, portant création de l’Institut National de Promotion de la Formation Technique et Professionnelle (INAP- FTP)
