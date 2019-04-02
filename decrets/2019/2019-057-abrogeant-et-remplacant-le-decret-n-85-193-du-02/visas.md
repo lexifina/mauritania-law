@@ -1,0 +1,1 @@
+Décret n°2019 – 057 du 02 Avril 2019 abrogeant et remplaçant le Décret n°85- 193 du 02 octobre 1985 déterminant les conditions d’application de certaines dispositions de l’ordonnance 84-136 du 6 juin 1984 portant règlement des établissements classés.
