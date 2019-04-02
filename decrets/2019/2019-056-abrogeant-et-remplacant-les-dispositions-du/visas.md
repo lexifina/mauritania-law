@@ -1,0 +1,1 @@
+Décret n°2019 – 056 du 02 Avril 2019 abrogeant et remplaçant les dispositions du décret 024-2005 du 14 mars 2005, fixant les conditions d’exercice des activités d’importation d’exportation, de raffinage, de reprise en raffinerie, de stockage, d’enfûtage, de transport, de distribution et de commercialisation des hydrocarbures et ses textes modificatifs.
