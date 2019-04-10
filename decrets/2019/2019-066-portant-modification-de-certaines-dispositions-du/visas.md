@@ -1,0 +1,1 @@
+Décret n° 2019-066 du 10 Avril 2019 portant modification de certaines dispositions du décret n° 2017- 127 du 02 novembre 2017 portant organisation et fonctionnement de l’Office de Gestion des Biens Gelés, Saisis et Confisqués et du Recouvrement des Avoirs Criminels
