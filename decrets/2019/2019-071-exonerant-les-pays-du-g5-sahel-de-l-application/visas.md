@@ -1,0 +1,1 @@
+Décret n°2019-071 du 22 Avril 2019 exonérant les pays du G5 Sahel de l’application des dispositions du décret n°2011-154 du 9 juin 2011 fixant un seuil minimum pour la tarification de la terminaison d’appels des communications téléphoniques internationales entrants en République Islamique de Mauritanie
