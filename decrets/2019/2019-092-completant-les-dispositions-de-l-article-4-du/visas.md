@@ -1,0 +1,1 @@
+Décret n°2019-092 du 15 Mai 2019 complétant les dispositions de l’article 4 du décret n°2018-070 du 24 avril 2018 fixant le cadre général du régime des études et les conditions d’obtention du diplôme national d’ingénieur
