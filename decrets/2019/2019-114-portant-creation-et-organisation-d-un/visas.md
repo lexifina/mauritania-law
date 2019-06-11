@@ -1,0 +1,1 @@
+Décret n°2019-114 du 11 Juin 2019 portant création et organisation d’un établissement public à caractère industriel et commercial dénommé « Office du Complexe Olympique » (OCO) I – Dispositions Générales
