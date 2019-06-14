@@ -1,0 +1,1 @@
+Loi n° 2019-028 autorisant la ratification de la Convention n°144 concernant les consultations tripartites destinées à promouvoir la mise en œuvre des normes internationales du travail adoptée à la 61ème session de la Conférence Internationale du Travail (21 juin 1976) L’Assemblée Nationale a adopté Le Président de la République promulgue la loi dont la teneur suit :
