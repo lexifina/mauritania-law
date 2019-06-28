@@ -1,0 +1,1 @@
+Décret n°279-2019 du 28 juin 2019 confiant l’intérim du Ministre de la Culture, de l’Artisanat et des relations avec le Parlement, Porte parole du Gouvernement au Ministre de la Fonction Publique, du Travail, de l’Emploi et de la Modernisation de l’Administration
