@@ -1,0 +1,1 @@
+Décret n° 2019-143 du 03 Juillet 2019 portant approbation d’une Convention d’Etablissement entre le Gouvernement de la République Islamique de Mauritanie et la Société China Road and Bridge Corporation (CRBC)
