@@ -1,0 +1,1 @@
+Décret n°2019 – 178 du 30 Juillet 2019 modifiant certaines dispositions du décret n°2016 -160 du 23 août 2019 portant réorganisation de l’Ecole Supérieure Polytechnique et fixant les règles de son fonctionnement.
