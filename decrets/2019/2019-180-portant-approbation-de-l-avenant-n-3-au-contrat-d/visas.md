@@ -1,0 +1,1 @@
+Décret n° 2019-180 du 30 Juillet 2019 Portant Approbation de l’Avenant N°3 au Contrat d’Exploration Production portant sur le bloc C13 du Bassin côtier, signé le 05 avril 2012 entre l’Etat Mauritanien et la société BP Mauritania Investments Limited se substituant à KOSMOS Energy Mauritania par contrat de cession devenu définitif le 29 décembre 2016.
