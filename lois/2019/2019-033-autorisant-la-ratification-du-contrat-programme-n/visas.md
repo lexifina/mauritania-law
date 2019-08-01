@@ -1,0 +1,1 @@
+Loi n° 2019-033 autorisant la ratification du contrat programme n°04/M.H.A/S.N.F.P signé en date du 22 mai 2019, entre l’Etat Mauritanien et la Société Nationale des Forages et Puits (SNFP) pour la période 2019-2022 L’Assemblée Nationale a adopté Le Président de la République promulgue la loi dont la teneur suit :
