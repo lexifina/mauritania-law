@@ -1,0 +1,1 @@
+Décret n° 359-2019 du 02 Octobre 2019 Fixant les attributions du Ministre de l’Enseignement Fondamental et de la Réforme du Secteur de l’Education Nationale et l’organisation de l’administration centrale de son département
