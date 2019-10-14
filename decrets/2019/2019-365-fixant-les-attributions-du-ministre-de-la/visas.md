@@ -1,0 +1,1 @@
+Décret n° 365-2019 du 14 Octobre 2019 fixant les attributions du Ministre de la Fonction Publique, du Travail et de la Modernisation de l’Administration et l’organisation de l’administration centrale de son département.
