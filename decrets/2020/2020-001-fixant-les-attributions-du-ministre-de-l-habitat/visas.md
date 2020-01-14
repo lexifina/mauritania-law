@@ -1,0 +1,1 @@
+Décret n° 001-2020 du 14 janvier 2020 fixant les attributions du Ministre de l’Habitat, de l’Urbanisme et de l’Aménagement du Territoire et l’organisation de l’administration centrale de son Département
