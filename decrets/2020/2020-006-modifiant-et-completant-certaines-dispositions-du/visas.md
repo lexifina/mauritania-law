@@ -1,0 +1,1 @@
+Décret n° 2020-006 du 31 Janvier 2020 modifiant et complétant certaines dispositions du décret n° 2017 - 127 du 02 novembre 2017, portant création, organisation et fonctionnement d’un établissement public à caractère administratif dénommé « Office de Gestion des Biens Gelés, Saisis et Confisqués et du Recouvrement des Avoirs Criminels »
