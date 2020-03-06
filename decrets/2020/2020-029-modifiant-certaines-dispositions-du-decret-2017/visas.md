@@ -1,0 +1,1 @@
+Décret n° 2020 -029 du 06 mars 2020 modifiant certaines dispositions du décret 2017 - 093 du 10 juillet 2017 portant création de l’Autorité Mauritanienne d’Assurance –Qualité de l’Enseignement Supérieur et fixant les règles de son organisation et de son fonctionnement.
