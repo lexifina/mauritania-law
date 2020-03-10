@@ -1,0 +1,1 @@
+Décret n° 036-2020 du 10 mars 2020fixant les attributions du Ministre de la Culture, de l’Artisanat et des Relations avec le Parlement et l’organisation de l’administration centrale de son Département
