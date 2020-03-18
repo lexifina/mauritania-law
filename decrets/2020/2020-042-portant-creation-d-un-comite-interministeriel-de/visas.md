@@ -1,0 +1,1 @@
+Décret n° 042–2020 du 18 mars 2020 portant création d’un Comité Interministériel de suivi de la feuille de route de la Présidence mauritanienne du G5 Sahel et fixant les règles de son organisation et de son fonctionnement.
