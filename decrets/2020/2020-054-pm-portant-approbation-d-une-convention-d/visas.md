@@ -1,0 +1,1 @@
+Décret n°2020-054 du 08 avril 2020 PM/ portant approbation d’une Convention d’Etablissement entre le Gouvernement de la République Islamique de Mauritanie et la Société MAURITANIENNE DE VOLAILLES (SMV-SA).
