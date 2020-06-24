@@ -1,0 +1,1 @@
+Décret n° 2020 – 070 du 24 juin 2020 portant modification de certaines dispositions du décret n°2006 – 126 portant statut des enseignants chercheurs universitaires et hospitalouniversitaires modifié par le décret n°2019 – 115/PM du 11 juin 2019.
