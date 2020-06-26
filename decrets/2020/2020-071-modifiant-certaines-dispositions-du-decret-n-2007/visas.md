@@ -1,0 +1,1 @@
+Décret n°2020-071 du 26 juin 2020 modifiant certaines dispositions du décret n°2007-088 en date du 03 avril 2007 définissant les produits soumis à la déclaration mensuelle obligatoire des stocks et les conditions de cette déclaration
