@@ -1,0 +1,1 @@
+Décret n°145-2020 du 04 août 2020 portant la ratification de la convention de crédit relative au financement du Programme d’appui au secteur des Micro, Petits et Moyens Projets, signée le 02 février 2020 à Abu Dhabi, entre la République Islamique de Mauritanie et les Emirats Arabes Unis, représentés par le Fonds Khalifa pour le Développement des Entreprises
