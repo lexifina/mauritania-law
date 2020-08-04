@@ -1,0 +1,1 @@
+Décret n° 150-2020 du 04 août 2020 portant la ratification de la convention de crédit, relative à la participation au financement du projet de la route Tidjikja-Kiffa-Selibaby-Frontière du Mali, signée le 05 mars 2020 au Koweït, entre le Gouvernement de la République Islamique de Mauritanie et le Fonds Arabe pour le Développement Economique et Social (FADES).
