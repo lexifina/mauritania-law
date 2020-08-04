@@ -1,0 +1,1 @@
+Décret n° 146-2020 du 04 août 2020 portant la ratification de la convention de crédit, relative au financement du projet de Développement des Oasis, signée le 05 mars 2020 au Koweït, entre le Gouvernement de la République Islamique de Mauritanie et le Fonds Arabe pour le Développement Economique et Social (FADES)
