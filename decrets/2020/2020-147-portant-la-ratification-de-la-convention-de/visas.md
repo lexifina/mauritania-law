@@ -1,0 +1,1 @@
+Décret n° 147-2020 du 04 août 2020 portant la ratification de la convention de crédit, signée le 05 mars 2020au Koweït entre la République Islamique de Mauritanie et le Fond Koweitien de Développement Economique Arabe (FKDEA), destinée au financement du projet de Construction de la Route Nema – N’beikit Lehwache
