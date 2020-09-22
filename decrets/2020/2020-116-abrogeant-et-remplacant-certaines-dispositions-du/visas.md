@@ -1,0 +1,1 @@
+Décret n° 2020-116 du 22 septembre 2020 abrogeant et remplaçant certaines dispositions du décret n° 2014 -188 du 08 décembre 2014 relatif au régime des congés et autorisations d’absence des fonctionnaires
