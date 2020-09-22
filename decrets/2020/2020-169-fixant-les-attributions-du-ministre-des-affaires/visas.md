@@ -1,0 +1,1 @@
+Décret n° 169-2020 du 22 septembre 2020 fixant les attributions du Ministre des Affaires Économiques et de la Promotion des Secteurs Productifs et l’organisation de l’administration centrale de son Département
