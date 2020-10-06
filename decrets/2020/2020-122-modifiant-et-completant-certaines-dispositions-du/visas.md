@@ -1,0 +1,1 @@
+Décret n° 2020-122 du 06 Octobre 2020 modifiant et complétant certaines dispositions du décret n° 2017 - 126 du 02 novembre 2017, abrogeant et remplaçant les dispositions des décrets d’application de la loi n° 2010 – 044 du 22 juillet 2010 portant Code des Marchés Publics
