@@ -1,0 +1,1 @@
+Décret n° 2020-130 du 16 octobre 2020 portant déclaration d’utilité publique l’emprise du couloir de servitude et de sécurité de la ligne 225 KV reliant la centrale duale 180 MW au poste OMVS de Nouakchott
