@@ -1,0 +1,1 @@
+Décret n° 2020-143 du 11 novembre 2020 portant modification de certaines dispositions du décret n° 2006-126 du 04 décembre 2006 modifié, portant statut des enseignants chercheurs universitaires et hospitalo– universitaires
