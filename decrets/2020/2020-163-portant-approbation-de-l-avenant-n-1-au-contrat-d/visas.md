@@ -1,0 +1,1 @@
+Décret n° 2020-163 du 08 décembre 2020 portant approbation de l’Avenant N°1 au contrat d’Exploration – Production relatif au bloc C-14 du Bassin Côtier, signé le 4 décembre 2017 entre l’Etat Mauritanien et la Société Exxon Mobil Mauritania (C-14) B.V.
