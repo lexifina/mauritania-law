@@ -1,0 +1,1 @@
+Décret n° 2021 -009 du 22 janvier 2021 portant approbation et déclarant d’utilité publique le plan de lotissement de la nouvelle ville Mousfeya (regroupement de Mousfeya, commune d’Adel Bagrou, Moughataa d’Amourj, Wilaya du Hodh Charghi)
