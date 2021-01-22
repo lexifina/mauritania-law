@@ -1,0 +1,1 @@
+Décret n° 2021 -008 du 22 janvier 2021 portant approbation et déclarant d’utilité publique le plan de lotissement de la ville de Boumdeid (Commune de Boumdeid, Moughataa de Boumdeid, Wilaya de l’Assaba)
