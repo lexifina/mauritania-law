@@ -1,0 +1,1 @@
+Décret n° 2021 -010 du 22 janvier 2021 portant approbation et déclarant d’utilité publique le plan de lotissement de l’extension de la ville d’Adel Bagrou (Commune d’Adel Bagrou, Moughataa d’Amourj, Wilaya du Hodh Charghi)
