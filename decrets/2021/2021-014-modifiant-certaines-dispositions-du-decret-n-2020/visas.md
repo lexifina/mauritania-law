@@ -1,0 +1,1 @@
+Décret n° 2021-014 du 27 janvier 2021 modifiant certaines dispositions du décret n° 2020-157 du 02 décembre 2020 portant composition et modalités de fonctionnement du Conseil National du Patrimoine Culturel.
