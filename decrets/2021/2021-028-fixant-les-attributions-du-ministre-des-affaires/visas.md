@@ -1,0 +1,1 @@
+Décret n° 028-2021 du 03 Mars 2021 fixant les attributions du Ministre des Affaires Économiques et de la Promotion des Secteurs Productifs et l’organisation de l’administration centrale de son Département.
