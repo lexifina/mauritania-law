@@ -1,0 +1,1 @@
+Décret n°2021-034 du12 mars 2021 abrogeant et remplaçant le décret n°2019-037 du 1er mars2019, modifiant et complétant certaines dispositions du décret n° 2002-053 du 16 juin 2002 portant création de l’Institut National de Promotion de la Formation Technique et Professionnelle (INAP-FTP).
