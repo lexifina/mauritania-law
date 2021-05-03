@@ -1,0 +1,1 @@
+Décret n° 2021-051 du 03 Mai 2021 portant Approbation du contrat d’Exploration-Production portant sur le Bloc C-7 du Bassin Côtier signé le 06 avril 2021 entre la République Islamique de Mauritanie et la société cairn PLC « Capricorn Mauritania Limited ».
