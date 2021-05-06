@@ -1,0 +1,1 @@
+Décret n° 2021-070 du 06 Mai 2021 portant modification de certaines dispositions du décret n° 2007 - 151 du 22 août 2007, modifié par le décret n° 2010 – 281 du 13 décembre 2010, fixant l’organisation et les règles de fonctionnement des Ecoles Normales d’Instituteurs
