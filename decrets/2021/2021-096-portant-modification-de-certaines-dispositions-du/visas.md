@@ -1,0 +1,1 @@
+Décret n°2021-96 du 24 mai 2021 portant modification de certaines dispositions du décret n°2020-042 du 23 mars 2020 modifiant certaines dispositions du décret n°2009-162 du 29 avril 2009 modifié, fixant les modalités d’attribution des bourses de l’enseignement supérieur et des stages de perfectionnement en Mauritanie et à l’étranger
