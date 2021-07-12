@@ -1,0 +1,1 @@
+Décret n°2021-119 du 12 juillet 2021 portant approbation d’une Convention d’établissement entre le Gouvernement de la République Islamique de Mauritanie et la Société les Grands Moulins de Taiba (GMT) –sa.
