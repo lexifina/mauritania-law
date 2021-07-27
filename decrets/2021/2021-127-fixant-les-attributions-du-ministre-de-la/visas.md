@@ -1,0 +1,1 @@
+Décret n° 127-2021 du 27 juillet 2021 PM fixant les attributions du Ministre de la Transition Numérique, de l’Innovation et de la Modernisation de l’Administration et l’organisation de l’administration centrale de son département.
