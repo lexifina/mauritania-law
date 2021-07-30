@@ -1,0 +1,1 @@
+Décret n° 2021-133 du 30 Juillet 2021 portant Approbation de l’Avenant N°1 au contrat d’Exploration-Production portant sur le Bloc C-31 du Bassin Côtier signé le 30 juin 2021 entre l’Etat Mauritanien et la Société Total E&P Mauritanie.
