@@ -1,0 +1,1 @@
+Décret n°140-2021 du 06 septembre 2021 modifiant certaines dispositions du décret n°391-2019 du 17 décembre 2019 fixant les attributions du Ministre des Affaires Étrangères, de la Coopération et des Mauritaniens de l'Extérieur et l’organisation de l’administration centrale de son Département
