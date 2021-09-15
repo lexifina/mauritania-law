@@ -1,0 +1,1 @@
+Décret n° 2021-157 du 15 septembre 2021 portant déclaration d’utilité publique de l’emprise de l’assiette foncière requise pour la réalisation du projet de construction du Pont de Rosso et de ses voies d’accès.
