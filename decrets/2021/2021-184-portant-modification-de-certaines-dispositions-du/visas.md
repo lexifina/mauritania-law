@@ -1,0 +1,1 @@
+Décret n°2021-184 du 28 octobre 2021 portant modification de certaines dispositions du décret n°2009-160 du 29 avril 2009 modifié, portant création, organisation et fonctionnement du Centre National des Œuvres Universitaires
