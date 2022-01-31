@@ -1,0 +1,1 @@
+Décret n° 2022-004 du 31 janvier 2022 portant approbation d’une Convention d’Etablissement entre le Gouvernement de la République Islamique de Mauritanie et la Société GRANDS MOULINS D’AFRIQUE GMA-Sa.
