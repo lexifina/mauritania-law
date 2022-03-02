@@ -1,0 +1,1 @@
+Décret n° 025-2022 du 02 mars 2022 abrogeant et remplaçant le décret n° 69– 372 du 06 novembre 1969 fixant l’uniforme des gouverneurs de région, de leurs adjoints, des préfets et des chefs d’arrondissement.
