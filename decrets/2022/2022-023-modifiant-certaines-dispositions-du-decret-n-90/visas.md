@@ -1,0 +1,1 @@
+Décret n° 2022-023 du 04 mars 2022 modifiant certaines dispositions du décret n° 90-118 du 19 août 1990, modifié et complété, fixant la composition, l’organisation et le fonctionnement des organes délibérants des établissements publics.
