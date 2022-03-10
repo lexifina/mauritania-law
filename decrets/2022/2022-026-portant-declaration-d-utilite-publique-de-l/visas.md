@@ -1,0 +1,1 @@
+Décret n°2022–026 du 10 mars 2022 portant déclaration d’utilité publique de l’emprise des couloirs de servitude et de sécurité des lignes électriques à haute et moyenne tension et des postes de transformation associés de la SOMELEC.
