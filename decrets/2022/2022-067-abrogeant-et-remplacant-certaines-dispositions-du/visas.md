@@ -1,0 +1,1 @@
+Décret n°2022-067 du 11 mai 2022 abrogeant et remplaçant certaines dispositions du décret n°2007-217 du 12 décembre 2007, modifié, portant création d’un établissement public à caractère administratif dénommé « l’Etablissement pour la Réhabilitation et la Rénovation de la ville de Tintane »
