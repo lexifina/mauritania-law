@@ -1,0 +1,1 @@
+Décret n° 2022-070 du 19 mai 2022 modifiant certaines dispositions du décret n° 2019-165 du 22 juillet 2019 portant création, organisation et fonctionnement d’un établissement public à caractère industriel et commercial dénommé : Agence de Gestion des Palais de Congrès de Mauritanie (A.P.C.M)
