@@ -1,0 +1,1 @@
+Décret n°2022-081 du 07 juin 2022 portant approbation d’une Convention d’Etablissement entre le Gouvernement de la République Islamique de Mauritanie et la Société EL MOURABITOUNE POUR LA PRODUCTION LAITIERE ET AGRICOLE-Sarl
