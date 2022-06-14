@@ -1,0 +1,1 @@
+Décret n°2022-087 du 14 juin 2022 modifiant certaines dispositions du décret n°97-059 du 28 juin 1997 portant création d’une société d’économie mixte dénommée « Société des Abattoirs de Nouakchott » (SAN)
