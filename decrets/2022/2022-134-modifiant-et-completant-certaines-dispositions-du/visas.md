@@ -1,0 +1,1 @@
+Décret n°134-2022 24 août 2022 modifiant et complétant certaines dispositions du décret n° 021-2013 du 26 février 2013, fixant les attributions du Ministre de la Justice et l’organisation de l’administration centrale de son Département
