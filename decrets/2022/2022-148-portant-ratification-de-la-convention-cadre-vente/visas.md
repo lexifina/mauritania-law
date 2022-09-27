@@ -1,0 +1,1 @@
+Décret n° 148-2022 du 27 septembre 2022 portant ratification de la convention cadre (vente à tempérament) signée le 04 juin 2022, entre la République Islamique de Mauritanie et la Banque Islamique de Développement (BID), destinée au financement du projet d’appui aux services de soins de santé maternelle et néonatale.
