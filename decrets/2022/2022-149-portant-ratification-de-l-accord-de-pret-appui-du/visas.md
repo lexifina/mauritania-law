@@ -1,0 +1,1 @@
+Décret n° 149-2022 du 27 septembre 2022 portant ratification de l’accord de prêt (appui du budget général) signé le 17 avril 2022, entre le Royaume d’Arabie Saoudite et la République Islamique de Mauritanie
