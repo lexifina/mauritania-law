@@ -1,0 +1,1 @@
+Décret n° 2022-137 du 30 septembre 2022 portant modification de certaines dispositions du décret n° 2006-126 du 04 décembre 2006, modifié, portant statut particulier des enseignants chercheurs universitaires et hospitalo-universitaires.
