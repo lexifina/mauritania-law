@@ -1,0 +1,1 @@
+Décret n° 2022-143 du 05 octobre 2022 Portant Création, Organisation et Fonctionnement d’un Etablissement Public à Caractère Administratif dénommé : Centre National des Opérations d'Urgence en Santé Publique (MELADH).
