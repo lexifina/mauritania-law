@@ -1,0 +1,1 @@
+Décret n°2022-164 du 07 novembre 2022 portant approbation d’une Convention d’Etablissement entre le Gouvernement de la République Islamique de Mauritanie et la Société Biladi pour la Production Agricole et Animale -SA
