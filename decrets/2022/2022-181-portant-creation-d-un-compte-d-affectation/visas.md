@@ -1,0 +1,1 @@
+Décret n°2022-181 du 14 décembre 2022 portant création d’un compte d’affectation spéciale (CAS) intitulé « Fonds pour la construction, la réhabilitation et l’équipement d’infrastructures scolaires (FCREIS)
