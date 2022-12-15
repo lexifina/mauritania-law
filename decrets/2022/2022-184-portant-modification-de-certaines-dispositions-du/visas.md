@@ -1,0 +1,1 @@
+Décret n°2022-184 du 15 décembre 2022 portant modification de certaines dispositions du décret n°2001-61 du 13 juin 2001 portant application de l’Ordonnance n°2001-02 du 19 avril 2001 créant l’Agence de Développement Urbain (ADU) de Nouakchott
