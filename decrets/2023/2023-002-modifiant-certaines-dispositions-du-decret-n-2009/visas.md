@@ -1,0 +1,1 @@
+Décret n°2023–002 du 5 janvier 2023 modifiant certaines dispositions du décret n°2009–169 du 03 mai 2009, modifié par le décret n°2018 – 083 du 10 mai 2018, portant création d’une compagnie aérienne dénommée « Mauritania Airlines International » (MAIL, International)
