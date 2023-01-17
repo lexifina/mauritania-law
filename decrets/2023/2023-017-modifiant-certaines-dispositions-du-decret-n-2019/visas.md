@@ -1,0 +1,1 @@
+Décret n°2023-017 du 17 janvier 2023 modifiant certaines dispositions du décret n° 2019-076 du 25 avril 2019, fixant les conditions d’organisation et de fonctionnement de l’Ordre National des Médecins Chirurgiens-Dentistes Mauritaniens (O.N.M.D.M).
