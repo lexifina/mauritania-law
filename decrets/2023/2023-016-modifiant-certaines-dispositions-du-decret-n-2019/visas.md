@@ -1,0 +1,1 @@
+Décret n°2023-016 du 17 janvier 2023 modifiant certaines dispositions du décret n° 2019-077 du 25 avril 2019, fixant l’organisation et le fonctionnement de l’Ordre National des Médecins de Mauritanie (O.N.M.M).
