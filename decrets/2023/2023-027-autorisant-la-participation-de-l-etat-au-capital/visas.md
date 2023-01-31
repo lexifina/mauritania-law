@@ -1,0 +1,1 @@
+Décret n°2023- 027 du 31 janvier 2023 autorisant la participation de l’Etat au capital de la société d’Aménagement du Littoral de Nouakchott (SALN) et fixant le montant et les modalités de cette participation.
