@@ -1,0 +1,1 @@
+Décret n°2023-028 du 31 janvier 2023 portant création d’un établissement public à caractère administratif dénommé « Ecole Normale d’Instituteurs de Kiffa » ( E N I . Kiffa) et fixant les règles de son organisation et de son fonctionnement.
