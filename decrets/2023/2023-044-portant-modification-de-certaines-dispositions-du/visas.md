@@ -1,0 +1,1 @@
+Décret n°044-2023 du 23 février 2023 portant modification de certaines dispositions du décret n°159-2021 du 20 octobre 2021, fixant les attributions du Ministre de la Santé et de l’organisation de l’administration centrale de son département
