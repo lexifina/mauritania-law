@@ -1,0 +1,6 @@
+# Loi n° 2023-013 du 23 février 2023 modifiant les dispositions de l’article 3 (nouveau) de la loi organique n°2018-030 du 17 juillet 2018, modifiant l’ordonnance n° 91-028 du 07 octobre 1991, modifiée, portant loi organique relative à l’élection des députés à l’Assemblée Nationale
+
+- Source : Journal officiel n° 1528 du 28 février 2023, <https://msgg.gov.mr/JO/2023/mauritanie-jo-2023-1528.pdf> ; texte repris de la copie du Hugging Face dataset endomorphosis/ipfs_mauritania_laws (texte du PDF du Journal officiel)
+- Date : 2023-02-23 (date du texte au sommaire du Journal officiel : promulgation ou signature ; publication au Journal officiel n° 1528 du 2023-02-28)
+- Couche texte : couche texte du PDF du Journal officiel (non relue ; mise en page sur deux colonnes défaite automatiquement)
+- Unités : 3 articles
