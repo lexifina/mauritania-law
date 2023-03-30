@@ -1,0 +1,1 @@
+Décret n°2023-067 du 30 mars 2023, portant modification de certaines dispositions du décret n°2006-126 du 04 décembre 2006, modifié, portant statut particulier des enseignants chercheurs universitaires et hospitalo-universitaires.
