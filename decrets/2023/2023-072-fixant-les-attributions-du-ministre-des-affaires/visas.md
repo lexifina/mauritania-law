@@ -1,0 +1,1 @@
+Décret N°072-2023 du 13 avril 2023 fixant les attributions du Ministre des Affaires Étrangères, de la Coopération et des Mauritaniens de l'Extérieur et l’organisation de l’administration centrale de son Département.
