@@ -1,0 +1,1 @@
+Décret n°2023-087 du 19 juin 2023 modifiant certaines dispositions du décret n°2009-158 du 29 avril 2009, modifié, portant création, organisation et fonctionnement de l’institut supérieur d’enseignement technologique de Rosso (ISET)
