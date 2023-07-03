@@ -1,0 +1,1 @@
+Décret n°2023-095 du 03 juillet 2023, fixant les modalités d’attribution des bourses aux élèves professeurs techniciens et aux élèves professeurs techniciens principaux en formation au Centre Supérieur d’Enseignement Technique (CSET) de Nouakchott.
