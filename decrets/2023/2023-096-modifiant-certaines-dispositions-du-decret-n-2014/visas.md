@@ -1,0 +1,1 @@
+Décret n°2023-096 du 17 juillet 2023 modifiant certaines dispositions du décret n°2014-010 du 29 janvier 204 portant création de l’institut supérieur de la jeunesse et des sports et fixant ses règles d’organisation et de fonctionnement.
