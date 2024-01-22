@@ -1,0 +1,1 @@
+Décret n°043-2024 du 22 janvier 2024 abrogeant et remplaçant les dispositions du décret n°157 bis-2023 du 26 septembre 2023 modifiant certaines dispositions du décret n°70-2022 du 10 mai 2022, fixant les attributions, l’organisation et les règles de fonctionnement de la Délégation Générale des Archives Nationales (DGAN)
