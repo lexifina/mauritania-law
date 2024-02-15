@@ -1,0 +1,3 @@
+Loi n°2024-017 portant loi de règlement définitif du budget de 2022 Ressources 2022 Dépenses 2022 Budget Ressources du 86 534780 275,51 budget général de l’Etat Recettes 80 182 821 073,73 intérieures Recettes 53 778 216 673,73 fiscales recettes non 22 606 325 071,89 fiscales recettes en 1 444 711 907,98 capital recettes 2 207 107 941,70 pétrolières (hors BIC et ITS) Recettes 146 459 478,43 exceptionnelles Ressources 6 351 959 201,78 extérieures Appuis 561 150 000,00 budgétaires Dons projets 5 790 809 201,78 L’Assemblée Nationale a adopté ;
+
+Le Président de la République promulgue la loi dont la teneur suit :
