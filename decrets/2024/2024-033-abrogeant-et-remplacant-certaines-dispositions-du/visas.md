@@ -1,0 +1,1 @@
+Décret n°2024-033 du 22 février 2024 abrogeant et remplaçant certaines dispositions du décret n°2021-138 du 3 août 2021, modifié, instituant une Carte Nationale d’Identité et fixant les conditions de sa délivrance
