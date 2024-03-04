@@ -1,0 +1,1 @@
+Décret n°2024-042 du 04 mars 2024 abrogeant et remplaçant certaines dispositions du décret n° 2012-031 du 25 janvier 2012, portant modification de certaines dispositions du décret n°64 - 169 du 15 décembre 1964, portant régime de l’immigration en Mauritanie et fixant les modalités de sécurisation de la carte de résident
