@@ -1,0 +1,1 @@
+Décret n°066-2024 du 14 mars 2024 Portant modification de certaines dispositions du décret n°0213-2017 /MIDEC /PR du 30 mai 2017 abrogeant et remplaçant le décret n° 81.027 du 19 Février 1981 portant statut des Officiers de la Garde Nationale et ses textes modificatifs.
