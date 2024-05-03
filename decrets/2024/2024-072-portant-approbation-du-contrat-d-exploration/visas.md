@@ -1,0 +1,1 @@
+Décret n°2024-072 du 03 mai 2024 portant approbation du Contrat d’Exploration – Production sur le Bloc BANDA & TEVET du Bassin Côtier signé le 1er avril 2024 entre l’Etat Mauritanien et la Société GO GAS HOLDING FZE
