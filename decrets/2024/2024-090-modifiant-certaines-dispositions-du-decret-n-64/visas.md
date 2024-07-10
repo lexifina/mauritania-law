@@ -1,0 +1,1 @@
+Décret n°2024-090 du 10 juillet 2024 modifiant certaines dispositions du décret n°64-134 du 03 août 1964 modifié, fixant l’avancement des officiers de l’Armée Nationale, les conditions d’admission des officiers de réserve dans l’Armée active, les limites d’âge des officiers
