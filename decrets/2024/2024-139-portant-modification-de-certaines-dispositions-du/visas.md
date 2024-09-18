@@ -1,0 +1,1 @@
+Décret n°2024-139 du 18 septembre 2024 portant modification de certaines dispositions du décret n° 2024 – 010 du 11 janvier 2024, portant création, organisation et fonctionnement du Comité National de pilotage de la Stratégie Nationale de Lutte Contre la Corruption (SNLCC).
