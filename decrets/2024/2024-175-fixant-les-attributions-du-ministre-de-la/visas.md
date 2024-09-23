@@ -1,0 +1,1 @@
+Décret n°175-2024 du 23 septembre 2024 fixant les attributions du Ministre de la Formation Professionnelle, de l’Artisanat et des Métiers et l’organisation de l’administration centrale de son Département.
