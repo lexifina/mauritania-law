@@ -1,0 +1,1 @@
+Décret n° 182-2024 du 30 septembre 2024P.M/M.C.A.C.R.P fixant les attributions du Ministre de la Culture, des Arts, de la Communication et des Relations avec le Parlement et l’organisation de l’administration centrale de son département
