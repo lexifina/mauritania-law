@@ -1,0 +1,1 @@
+Décret n°181-2024 du 30 septembre 2024/P.M/M.D.P.E.R.F/ fixant les attributions du Ministre des Domaines, du Patrimoine de l’État et de la Réforme Foncière et l’organisation de l’administration centrale de son Département
