@@ -1,0 +1,1 @@
+Décret n°192-2024/ PM du 07 octobre 2024 fixant les attributions du Ministre de la Pêche, des Infrastructures Maritimes et Portuaires et l’organisation de l’Administration Centrale de son Département.
