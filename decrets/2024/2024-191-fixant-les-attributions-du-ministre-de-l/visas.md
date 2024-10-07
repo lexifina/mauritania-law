@@ -1,0 +1,1 @@
+Décret n° 191-2024 du 07 octobre 2024 Fixant Les Attributions du Ministre de l’Autonomisation des Jeunes, de l’Emploi, des Sports et du Service Civique et l’organisation de l’administration centrale de son département.
