@@ -1,0 +1,1 @@
+Décret n°2024-0184 du 24 décembre 2024 portant modification de certaines dispositions du décret n°2011-222 du 22 septembre 2011 portant modification de certaines dispositions du décret 87-253 du 15 octobre 1987, modifié par le décret n°2008-036 du 5 mars 2008 portant création d’un établissement public dénommé « Port Autonome de Nouakchott dit Port de l’Amitié (PANPA) »
