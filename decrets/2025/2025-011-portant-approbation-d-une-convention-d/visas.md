@@ -1,0 +1,1 @@
+Décret n°2025-011 du 04 février 2025 portant approbation d’une Convention d’Etablissement entre le Gouvernement de la République Islamique de Mauritanie et la Société Cimenterie de Mauritanie d’Aleg-SARL.
