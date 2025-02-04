@@ -1,0 +1,1 @@
+Décret n°2025-012 du 04 février 2025 portant approbation d’une Convention d’Etablissement entre le Gouvernement de la République Islamique de Mauritanie et la Société Mauritanienne des Industries Nouvelles (MIN)- SA.
