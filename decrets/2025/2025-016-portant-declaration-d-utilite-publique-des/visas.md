@@ -1,0 +1,1 @@
+Décret n°2025-016 du 06 février 2025 portant Déclaration d'Utilité Publique des travaux du Projet de renforcement, de sécurisation de l’approvisionnement en eau potable (AEP) de la ville de Nouakchott à partir du champ captant d’Idini.
