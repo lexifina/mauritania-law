@@ -1,0 +1,1 @@
+Décret n°070-2025 du 27 mars 2025/P.M/M.A.E.C.M.E/fixant les attributions du Ministre des Affaires Étrangères, de la Coopération Africaine et des Mauritaniens de l’Extérieur et l’organisation de l’administration centrale de son Département
