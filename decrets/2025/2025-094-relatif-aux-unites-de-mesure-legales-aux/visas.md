@@ -1,0 +1,1 @@
+Décret n°2025-094 du 24 juin 2025PM/MMI relatif aux unités de mesure légales, aux conditions d’importation d'instruments de mesure et les redevances sur les opérations de contrôles métrologiques légaux
