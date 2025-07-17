@@ -1,0 +1,1 @@
+Décret n° 2025-105 du 17 juillet 2025 modifiant certaines dispositions du décret n° 2021-026 du 24 Février 2021 portant création, organisation et fonctionnement du Groupe Polytechnique et modifiant les noms de certains instituts du Groupe Polytechnique.
