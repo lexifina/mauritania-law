@@ -1,0 +1,1 @@
+Décret n°2025-177 du 12 décembre 2025 portant application de certaines dispositions de la loi n° 2024-030 du 8 juillet 2024 abrogeant et remplaçant la loi n° 2013-001 du 02 janvier 2013 portant création de la Zone Franche de Nouadhibou
