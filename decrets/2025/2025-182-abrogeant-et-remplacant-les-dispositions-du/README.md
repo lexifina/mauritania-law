@@ -1,0 +1,6 @@
+# Décret n° 2025-182 du 16 décembre 2025 abrogeant et remplaçant les dispositions du décret n°2018- 112 du 25 juin 2018, modifiant certaines dispositions des décrets portants créations et organisations des Etablissements publics à caractères administratifs dénommés Centres Hospitaliers de Néma, Aioun, Kiffa, Aleg, Atar, Nouadhibou, Zouératt, Tidjikja, Akjoujt, Boghé, Rosso, Kaédi, Sélibaby, Centre Hospitalier National, Cardiologie, Oncologie, l’Institut National de Recherche en Santé Publique, Institut National de Virologie, Mère et Enfant, Laboratoire Nationale de Contrôle des Qualités de Médicaments, l’Amitié, Cheikh Zayed, Centre National de Transfusion Sanguine, Centre National des Spécialités et de l’Appareil Locomoteur, le CNORF
+
+- Source : Journal officiel n° 1596 du 30 décembre 2025, <https://msgg.gov.mr/JO/2025/mauritanie-jo-2025-1596.pdf> ; texte repris de la copie du Hugging Face dataset endomorphosis/ipfs_mauritania_laws (texte du PDF du Journal officiel)
+- Date : 2025-12-16 (date du texte au sommaire du Journal officiel : promulgation ou signature ; publication au Journal officiel n° 1596 du 2025-12-30)
+- Couche texte : couche texte du PDF du Journal officiel (non relue ; mise en page sur deux colonnes défaite automatiquement)
+- Unités : 4 articles
