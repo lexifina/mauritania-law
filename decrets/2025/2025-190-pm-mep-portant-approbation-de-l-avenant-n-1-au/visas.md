@@ -1,0 +1,1 @@
+Décret n°2025-190 du 30 décembre 2025/PM/MEP portant Approbation de l’Avenant N°1 au contrat d’Exploration- Production relatif au Bloc Banda et Tevet du Bassin Côtier signé le 5 décembre 2025 entre l’Etat Mauritanien et la Société GO GAS HOLDING FZE
