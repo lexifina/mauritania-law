@@ -1,0 +1,1 @@
+Décret n°2026-038 du 24 février 2026/PM/MDPERF portant délimitation et déclaration d’utilité publique d’une réserve foncière à Nouakchott ouest, Moughataa de Sebkha, au profit de la Société d’Aménagement du Littoral de Nouakchott (SALN)
