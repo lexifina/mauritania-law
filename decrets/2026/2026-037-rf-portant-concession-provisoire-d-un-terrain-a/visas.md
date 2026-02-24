@@ -1,0 +1,1 @@
+Décret n°2026-037 du 24 février 2026/PM/MDPERF Portant concession provisoire d’un terrain à Nouakchott Ouest, Moughataa de Tevragh zeina au profit de la Société d'Aménagement du Littoral de Nouakchott (la « SALN »)
