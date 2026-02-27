@@ -1,0 +1,1 @@
+Décret n°2026-045 du 27 février 2026/PM Abrogeant et remplaçant certaines dispositions du décret n°98-022 du 19 Avril 1998 modifié, relatif au régime commun des concours administratifs et examens professionnels
