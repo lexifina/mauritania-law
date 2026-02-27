@@ -1,0 +1,1 @@
+Décret n°046-2026 du 04 mars 2026/ P.R portant la ratification de la convention cadre (financement sous forme de vente à terme), signée le 18 octobre 2025, entre la République Islamique de Mauritanie et la Banque Islamique de Développement (BID), destinée au financement du Projet d’Extension du Centre National de Cardiologie à Nouakchott
