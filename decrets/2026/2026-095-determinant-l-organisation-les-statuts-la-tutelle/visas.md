@@ -1,0 +1,1 @@
+Décret n°2026-095 du 22 juin 2026/PM/MMI déterminant l’Organisation, les statuts, la tutelle, les conditions et les modalités d’exercice des agents publics chargés du contrôle métrologique légal et fixant la période transitoire pour se mettre en conformité aux dispositions de la loi n° 2010-030 du 05 juillet 2010, Organisant la Métrologie en Mauritanie
