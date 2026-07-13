@@ -1,0 +1,1 @@
+Loi n°2026-028 modifiant et complétant certaines dispositions de la loi n° 2011- 016 du 27 février 2011 fixant le statut des personnels non officiers de l’armée nationale L’Assemblée Nationale a adopté, Le Président de la République promulgue la loi dont la teneur suit :
