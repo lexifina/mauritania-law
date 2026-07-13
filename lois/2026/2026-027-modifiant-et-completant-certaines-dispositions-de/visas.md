@@ -1,0 +1,1 @@
+Loi n°2026-027 modifiant et complétant certaines dispositions de la loi n° 64-130 du 14 Juillet 1964 fixant le statut des officiers de l’armée active et de la réserve L’Assemblée Nationale a adopté, Le Président de la République promulgue la loi dont la teneur suit :
