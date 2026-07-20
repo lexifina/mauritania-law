@@ -1,0 +1,1 @@
+Décret n°2026-116 du 20 juillet 2026 P.M/M.J/ portant modification de certaines dispositions du décret n° 2019- 198 du 23 octobre 2019 portant composition et règles d'organisation et de fonctionnement du Comité national de lutte contre le blanchiment de capitaux et le financement du terrorisme (Comité) et l’Unité des investigations financières (Unité)
