@@ -1,0 +1,1 @@
+Décret n°2016-115 du 20 juillet 2026 modifiant et complétant certaines dispositions du décret n° 2019-197 portant application de la loi n° 2019 – 017 du 20 février 2019, relative à la lutte contre le blanchiment de capitaux et le financement du terrorisme.
