@@ -92,3 +92,23 @@ Every word of law in this repository comes from the official sources above.
 
 The commit messages are written by `build.py` from the source data.
 
+## Later additions, 2026-11-27
+
+From 2026-11-27 the repository is extended by a build script (Lexifina's build scriptsmr_build.py`), not by
+`tools/build.py`. It appends commits to `main` and never rewrites history.
+
+- Layout: one pure-rename commit moved `code-penal/`, `code-de-commerce/`, `code-du-travail/` into `codes/` and
+  `statut-general-fonctionnaires/` to `lois/1993/93-09-statut-general-des-fonctionnaires/`; see `STRUCTURE.md`.
+- Sources: the Ministry of Finance's Recueil des textes (8 listing pages, one official PDF per text, title, number and
+  date from the listing or page 1) and FAOLEX records for Mauritania (URLs from FAOLEX's public sitemaps; title and
+  `date_of_text` from the record, PDF from faolex.fao.org/docs/pdf/). WIPO Lex records were tried; most are scans or
+  Droit-Afrique copies without a number in the title and were left out.
+- Text: only PDFs with a text layer are taken (at least 250 characters a page, at least 85% of tokens ordinary words);
+  no OCR of our own. Layers laid over scans by the publisher are tagged `Text-source: publisher OCR`.
+- Dates: the date in the text's title (promulgation/signature), noon Africa/Nouakchott; the sources do not give the
+  Journal officiel date. Before 1970: 1 January 1970, the real day in the subject and `In-force`.
+- Duplicates: one text per kind and number (`2018-039` = `2018-39`; `157-2007` = `2007-157`); arrêtés per number and
+  year. Texts already in the repository are not taken again. Individual nominations are not taken.
+- Not used: msgg.gov.mr (Journal officiel and Codes usuels): its legal notice forbids reproduction without prior
+  express authorisation. justice.gov.mr timed out.
+- Results at this update: 752 texts taken, 505 held (scans without a text layer, unparsed titles, duplicates).
