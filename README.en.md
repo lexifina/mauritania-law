@@ -11,7 +11,7 @@ The law of Mauritania as a git history: one file per article, one commit per ver
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Mauritania's national law, which global-law reads at `mauritania/national/acts/`.
 
-**What is in it now:** the Constitution (1991, as revised to 2017), the Code pénal, the Code de commerce, the Code du travail, the civil-service statute (six versions) and 853 other texts, each in the oldest version available: 166 laws (including the finance laws since 1959), 32 ordinances, 402 decrees, 252 orders and 1 decisions of the regulatory authority; 12 texts also carry their official Arabic text (`<act>/ar/`). [`corpus.json`](corpus.json) lists them with their dates and sources; [`STRUCTURE.md`](STRUCTURE.md) describes the layout.
+**What is in it now:** the Constitution (the 1991 text and the consolidated versions of 2006, 2012 and 2017), 9 codes (among them the Code pénal, the Code de procédure pénale, the Code des obligations et des contrats, the Code de procédure civile, commerciale et administrative, the Code du statut personnel, the Code de commerce and the Code du travail), the civil-service statute (six versions) and 1891 other texts, each in the oldest version available: 483 laws (including the finance laws since 1959), 36 ordinances, 1119 decrees, 252 orders and 1 decisions of the regulatory authority; 12 texts also carry their official Arabic text (`<act>/ar/`). [`corpus.json`](corpus.json) lists them with their dates and sources; [`STRUCTURE.md`](STRUCTURE.md) describes the layout.
 
 Each act is a folder, filed by kind and year (`codes/<code>/`, `lois/<année>/<numéro>-<objet>/`, `ordonnances/`, `decrets/`, `arretes/`), with one file per article, `art-NNN.md` (`lois/1993/93-09-statut-general-des-fonctionnaires/art-002.md` is Article 2 of the civil-service statute, loi n° 93-09); each folder's `README.md` lists its articles and when each last changed.
 
@@ -51,12 +51,12 @@ Each commit is dated at noon, Africa/Nouakchott, on the day the version took eff
 
 - the civil-service statute and its amending laws: the promulgation date each official PDF prints, since none states a separate commencement day or Journal officiel date; the Code du travail: 6 July 2004, the date of loi n° 2004-017;
 - the Code pénal: 29 February 1984, the Journal officiel (n° 608-609) in which WIPO Lex gives it entering into force; the Code de commerce: 30 November 2015, the day loi n° 2015-32 took effect, per WIPO Lex;
-- the other laws, ordinances, decrees and orders: the date of the text in its title (promulgation or signature); their sources do not give the Journal officiel date;
-- the Constitution: 15 August 2017, the day of the constitutional laws n° 2017-021 and 2017-022 named in its title; the consolidated text gives no date of its own.
+- the other laws, ordinances, decrees and orders: the date of the text in its title or in the Journal officiel table of contents (promulgation or signature); for texts taken from the Journal officiel, the `Published:` trailer gives the Journal officiel number and date, which the other sources do not give;
+- the Constitution: 20 July 1991 (ordonnance n° 91-022), 12 July 2006 (loi constitutionnelle n° 2006-014), 20 March 2012 (loi constitutionnelle n° 2012-015) and 15 August 2017, the day of the constitutional laws n° 2017-021 and 2017-022 named in the title of the Ministère des Finances consolidated text.
 
-Acts were added in batches, so `git log` over the whole repository is not in date order; the `In-force:` trailer gives each version's day.
+The history has been rebuilt in order of in-force dates; the `In-force:` trailer gives each version's day.
 
-Each version is credited to the law that made it (`Loi n° 2021-010 <loi-2021-010@finances.gov.mr.invalid>`); the Constitution, the Code pénal and the Code de commerce, here only in the oldest version available, are credited to the publisher, `Ministère des Finances (Mauritanie)`. The committer is Lexifina.
+Each version is credited to the law that made it (`Loi n° 2021-010 <loi-2021-010@finances.gov.mr.invalid>`); the 2017 version of the Constitution, the Code pénal and the Code de commerce, taken from consolidated texts, are credited to the publisher, `Ministère des Finances (Mauritanie)`. The committer is Lexifina.
 
 ## How it is checked
 
@@ -68,8 +68,8 @@ Each version is credited to the law that made it (`Loi n° 2021-010 <loi-2021-01
 
 ## What it does not show
 
-- **Much of Mauritanian law.** The Journal officiel and the "Codes usuels de Mauritanie" of the Secrétariat général du Gouvernement (msgg.gov.mr) are not used: its legal notice forbids any reproduction without prior express permission. Missing as a result are, among others, the Code de procédure pénale, the Code du statut personnel and the Code des obligations et des contrats. Texts published as scans without a text layer are left out (360 so far; no OCR). The other texts are in the oldest version available, without later amendments. Decisions of the Conseil constitutionnel are in a separate, private repository.
-- **Later amendments, for four acts.** The Code pénal is the 1983 ordinance as published (later changes, such as to article 306 in 2018, are not applied); the Code du travail is loi n° 2004-017 as enacted (loi n° 2022-025 and earlier amending laws are not applied). The Constitution and the Code de commerce are one consolidated text each; their earlier texts are not separate versions.
+- **Much of Mauritanian law.** The site of the Secrétariat général du Gouvernement (msgg.gov.mr), which publishes the Journal officiel and the "Codes usuels de Mauritanie", is not used directly: its legal notice forbids any reproduction without prior express permission. The Journal officiel texts of 2015 to 2026 come from a secondary copy of its PDFs (the Hugging Face dataset `endomorphosis/ipfs_mauritania_laws`), and several codes from copies of msgg.gov.mr and droit-afrique.com kept by the Internet Archive; the Journal officiel before 2015, which holds most laws and ordinances of 1960 to 1991, is missing. Scanned codes without a text layer are OCRed (Tesseract, not proofread, trailer `Text-layer: ocr`); other scans are still left out. The other texts are in the oldest version available, without later amendments. Decisions of the Conseil constitutionnel are in a separate, private repository.
+- **Later amendments, for the codes.** The Code pénal is the 1983 ordinance as published (later changes, such as to article 306 in 2018, are not applied); the Code du travail is loi n° 2004-017 as enacted (loi n° 2022-025 and earlier amending laws are not applied). The Code de commerce is one consolidated text; its earlier texts are not separate versions. The Constitution has four versions; those of 2006 and 2012 are the Digithèque MJP consolidated texts.
 - **Transitional rules.** Article 2 of loi n° 2020-020 applies its changes only to staff not retired before 1 July 2020; that rule is not written into the statute's text.
 - **Headings.** Livre, Titre, Chapitre and Section headings are left out, and paragraph breaks are rebuilt from the PDF's line layout, so a few paragraphs that print separates may be joined.
 - **Article 98 of the Code du travail** is printed twice in the source; both are kept, the second as `codes/code-du-travail/art-098-dup2.md`.
@@ -85,6 +85,9 @@ Each version is credited to the law that made it (`Loi n° 2021-010 <loi-2021-01
 | [Autorité de Régulation](https://www.are.mr) | Official PDFs of its reference texts (telecoms, electricity, water, post) | each text as published | laws, decrees, regulatory orders and CNR decisions; licences, specifications and sanctions left out; recent scans without a text layer left out |
 | [Cour suprême](https://coursupreme.mr), [Présidence](https://www.presidence.mr), [Primature](https://www.primature.gov.mr), [Fonction publique](https://www.fonctionpublique.gov.mr) and other ministries | Official PDFs, mostly Arabic | each text as published | Arabic texts (`ar/`) and texts not available in French; unreadable Arabic text layers left out |
 | [WIPO Lex](https://www.wipo.int/wipolex/) | Official texts republished by WIPO, PDFs with a text layer | one text each | The Code pénal as published (MR004) and the Code de commerce as amended in 2015 (MR028) |
+| [Journal officiel, Hugging Face copy](https://huggingface.co/datasets/endomorphosis/ipfs_mauritania_laws) | Secondary copy of the text of the Journal officiel PDFs (msgg.gov.mr), n° 1341 to 1612 (2015-2026) | each text as published in the Journal officiel | laws, ordinances and regulatory decrees cut out using each issue's table of contents; `Published:` and `Source-status: secondary copy` trailers |
+| [Internet Archive](https://web.archive.org/): msgg.gov.mr, droit-afrique.com | Archived copies of PDFs (codes, single texts) | each text as published | Code de procédure pénale, Code des obligations et des contrats, Code de procédure civile, commerciale et administrative, Code du statut personnel (OCR) and other codes; `Source-status: secondary copy` trailer |
+| [Digithèque MJP](https://mjp.univ-perp.fr/constit/mr.htm) (Université de Perpignan), via the Internet Archive | Texts of the Constitution | the 1991 text, the consolidated texts of 2006 and 2012 | secondary copy |
 
 ## Licence
 
