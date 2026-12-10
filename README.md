@@ -93,7 +93,7 @@ Chaque version est attribuée à la loi qui l’a opérée (`Loi n° 2021-010 <l
 
 Voir [`LICENSE`](LICENSE). Le texte juridique est copié des PDF officiels ou des copies (FAOLEX, WIPO Lex) qui y sont cités ; la formulation de la loi n’est pas modifiée, et les éditeurs n’approuvent pas ce dépôt. Les contributions propres de Lexifina (l’organisation de l’historique, les messages de commit, les tableaux et les outils) sont versées dans le domaine public sous CC0 1.0.
 
-Aucun modèle d’IA n’a rédigé, traduit ni corrigé de texte juridique, et aucun ne s’exécute lors de la construction ; les scripts ont été écrits par des modèles d’IA, Claude Code et Codex (voir [`REPRODUCE.md`](REPRODUCE.md)).
+Aucun modèle d’IA n’a rédigé, traduit ni corrigé de texte juridique, et aucun ne s’exécute lors de la construction ; les scripts ont été écrits par des modèles d’IA, an AI model et Codex (voir [`REPRODUCE.md`](REPRODUCE.md)).
 
 Ceci est une traduction de la version anglaise ([README.en.md](README.en.md)) ; en cas de divergence, la version anglaise fait foi.
 
