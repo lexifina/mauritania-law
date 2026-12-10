@@ -93,7 +93,7 @@ Each version is credited to the law that made it (`Loi n° 2021-010 <loi-2021-01
 
 See [`LICENSE`](LICENSE). The legal text is copied from the official PDFs, or the copies (FAOLEX, WIPO Lex), it names; the wording of the law is not changed, and the publishers do not endorse this repository. Lexifina's own contributions (the arrangement of the history, the commit messages, the tables and the tools) are dedicated to the public domain under CC0 1.0.
 
-No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by AI models, Claude Code and Codex (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by AI models, an AI model and Codex (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
