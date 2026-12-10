@@ -107,3 +107,5 @@ Constitution · 1 versions, from 2017-08-15 (latest in force: 2017-08-15) · <ht
 | Art. 101 | [art-101.md](art-101.md) | 0 |  |
 | Art. 102 | [art-102.md](art-102.md) | 0 |  |
 | Préambule | [preamble.md](preamble.md) | 0 |  |
+
+Notes de la version consolidée du Secrétariat Général du Gouvernement (textes de révision, articles marqués « nouveau » ou « abrogé ») : [notes.json](notes.json).
