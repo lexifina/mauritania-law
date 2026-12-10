@@ -3,6 +3,12 @@ international/declaration-universelle-des-droits-de-l-homme/, as a reference tex
 of 20 July 1991 proclaims the Mauritanian people's attachment to the principles of the Universal Declaration of
 Human Rights of 10 December 1948 and of the African Charter on Human and Peoples' Rights of 28 June 1981.
 
+With --part notes it writes constitution/notes.json instead (Kind: documentation): the notes of the consolidated
+text published by the Secrétariat Général du Gouvernement (NOTES_URL, saved as DIR/msgg-constitution.pdf; text
+layer read with `pdftotext -enc UTF-8`): its heading listing the ordinance that promulgated the Constitution and
+the four constitutional laws that revised it, and each article it marks "(nouveau)" (text issued from a revision)
+or "(abrogé)".
+
 Run from the repository root with standard-library Python 3.9 or later:
 
     python tools/constitution/append.py --src DIR            # write the folder
@@ -94,12 +100,70 @@ def build(src):
     return files
 
 
+NOTES_URL = 'https://msgg.gov.mr/upload/Constitution.pdf'
+NOTES_SHA256 = '2a3b6c0864f53bdaf6d80abca96896000f43787305ce2645749d16e18083b900'
+NOTES_OUT = Path('constitution/notes.json')
+NOTES_README = Path('constitution/README.md')
+NOTES_LINE = ("Notes de la version consolidée du Secrétariat Général du Gouvernement (textes de révision, articles "
+              "marqués « nouveau » ou « abrogé ») : [notes.json](notes.json).")
+
+
+def notes_build(src):
+    import json
+    pdf = Path(src) / 'msgg-constitution.pdf'
+    if hashlib.sha256(pdf.read_bytes()).hexdigest() != NOTES_SHA256:
+        sys.exit('unexpected source file: ' + pdf.name)
+    text = subprocess.run(['pdftotext', '-enc', 'UTF-8', str(pdf), '-'], capture_output=True,
+                          check=True).stdout.decode('utf-8').replace('\r\n', '\n')
+    lines = [re.sub(r'\s+', ' ', l).strip() for l in text.split('\n')]
+    start = next(i for i, l in enumerate(lines)
+                 if l.startswith('Constitution de la République Islamique de Mauritanie promulguée'))
+    end = next(i for i, l in enumerate(lines) if l.startswith('PREAMBULE'))
+    header = [re.sub(r'^[\ue000-\uf8ff\s]+', '', l) for l in lines[start:end] if l]  # list bullets dropped
+    notes = [{'provision': 'Constitution', 'note': '\n'.join(header), 'source': NOTES_URL}]
+    for l in lines[end:]:
+        m = re.match(r'^(Article \d+(?: \w+)?) ?(?:\((nouveau)\)|: \((abrogé)\))', l)
+        if m:
+            notes.append({'provision': m.group(1), 'note': '(%s)' % (m.group(2) or m.group(3)), 'source': NOTES_URL})
+    if len(header) != 5 or len(notes) < 40:
+        sys.exit('unexpected layout: %d header lines, %d notes' % (len(header), len(notes)))
+    return json.dumps({'status': [], 'notes': notes}, ensure_ascii=False, indent=1) + '\n'
+
+
+def notes_main(args):
+    text = notes_build(args.src)
+    if args.check:
+        held = subprocess.run(['git', 'show', 'HEAD:' + NOTES_OUT.as_posix()], capture_output=True).stdout
+        print('notes.json matches HEAD' if held.decode('utf-8') == text else 'notes.json differs from HEAD')
+        return
+    NOTES_OUT.write_bytes(text.encode('utf-8'))
+    readme = NOTES_README.read_bytes().decode('utf-8')
+    if NOTES_LINE not in readme:
+        NOTES_README.write_bytes((readme.rstrip('\n') + '\n\n' + NOTES_LINE + '\n').encode('utf-8'))
+    print('notes.json written')
+    if args.commit:
+        head = int(subprocess.run(['git', 'log', '-1', '--format=%ct'], capture_output=True, text=True).stdout)
+        now = '@%d +0000' % max(int(time.time()), head + 1)
+        env = dict(os.environ, GIT_AUTHOR_NAME='Lexifina', GIT_AUTHOR_EMAIL='mauritania-law@lexifina.com',
+                   GIT_AUTHOR_DATE=now, GIT_COMMITTER_DATE=now)
+        subprocess.run(['git', 'add', '--sparse', '--', NOTES_OUT.as_posix(), NOTES_README.as_posix(),
+                        'tools/constitution/append.py'], check=True)
+        msg = ('constitution/notes.json: notes of the consolidated text published by the Secrétariat Général du '
+               'Gouvernement\n\nIn-force: %s\nSource: %s\nKind: documentation\n') % (
+            time.strftime('%Y-%m-%d', time.gmtime()), NOTES_URL)
+        subprocess.run(['git', '-c', 'user.name=Lexifina', '-c', 'user.email=mauritania-law@lexifina.com',
+                        'commit', '-q', '-m', msg], check=True, env=env)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--src', required=True)
     ap.add_argument('--check', action='store_true')
     ap.add_argument('--commit', action='store_true')
+    ap.add_argument('--part', choices=['udhr', 'notes'], default='udhr')
     args = ap.parse_args()
+    if args.part == 'notes':
+        return notes_main(args)
     files = build(args.src)
     if args.check:
         ok = sum(subprocess.run(['git', 'show', 'HEAD:%s/%s' % (OUT.as_posix(), name)],
